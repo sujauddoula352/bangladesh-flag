@@ -1,0 +1,33 @@
+.green{
+    height:400px;
+    width:700px ;
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px auto;
+    border-radius: 10px;
+}
+.red{
+     width:250px ;
+    height:250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    border-radius:100%;
+}
+.red:hover{
+    transform: rotate(360deg);
+    box-shadow: 0 0 15px red; 
+    transition: transform 0.30s ease;
+}
+.red img{
+    margin-top: 25px;
+    border-radius: 100%;
+}
+.red img:hover{
+   filter: blur(2px); 
+    opacity: 0.9;  
+}
+
